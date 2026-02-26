@@ -1,0 +1,1446 @@
+<!doctype html>
+<html class="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gabarita INSS - Alta Conversão</title>
+
+    <!-- Material Symbols & Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ffd900",
+              "primary-hover": "#e6c300",
+              "background-light": "#f8f8f5",
+              "background-dark": "#181710",
+              "surface-dark": "#28261b",
+              "surface-light": "#ffffff",
+              "border-dark": "#3a3727",
+              "surface-border": "#3a3727",
+              "text-main": "#e2e8f0",
+              "text-primary": "#ffffff",
+              "text-muted": "#bcb79a",
+              "text-secondary": "#bcb79a",
+              "text-gold": "#bcb79a",
+              "card-dark": "#28261b",
+              "accent-red": "#ef4444",
+              "accent-green": "#22c55e",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              "2xl": "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .gold-gradient-text {
+        background: linear-gradient(to right, #ffd900, #fff7ad, #ffd900);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .progress-bar-stripe {
+        background-image: linear-gradient(
+          45deg,
+          rgba(255, 255, 255, 0.15) 25%,
+          transparent 25%,
+          transparent 50%,
+          rgba(255, 255, 255, 0.15) 50%,
+          rgba(255, 255, 255, 0.15) 75%,
+          transparent 75%,
+          transparent
+        );
+        background-size: 1rem 1rem;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      details > summary {
+        list-style: none;
+      }
+      details > summary::-webkit-details-marker {
+        display: none;
+      }
+    </style>
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
+      fbq("init", "1457093305974083");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1457093305974083&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-10834971026"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "AW-10834971026");
+    </script>
+    <!-- End Google tag -->
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display min-h-screen flex flex-col overflow-x-hidden antialiased selection:bg-primary selection:text-surface-dark"
+  >
+    <!-- NAVBAR (From Screen 3 - Hero) -->
+    <header
+      class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-dark/90 border-b border-border-dark px-6 py-4 flex justify-center"
+    >
+      <div class="flex items-center justify-between w-full max-w-[1200px]">
+        <div class="flex items-center gap-3 text-white">
+          <div class="size-8 text-primary">
+            <span class="material-symbols-outlined !text-3xl">school</span>
+          </div>
+          <h2 class="text-white text-xl font-bold tracking-tight">
+            Gabarita INSS
+          </h2>
+        </div>
+        <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+          <div class="flex items-center gap-8">
+            <!-- Removed Sobre, Depoimentos, and Planos link per user request -->
+          </div>
+          <!-- Removed Entrar button per user request -->
+        </div>
+        <button class="md:hidden text-white">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col items-center w-full">
+      <!-- == SCREEN 3: HERO & URGENCY COUNTER == -->
+      <section
+        class="relative flex flex-col items-center justify-center pt-16 pb-12 px-4 md:px-10 w-full"
+      >
+        <div
+          class="absolute inset-0 z-0 overflow-hidden pointer-events-none w-full"
+        >
+          <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-primary/10 blur-[120px] rounded-full"
+          ></div>
+        </div>
+        <div
+          class="layout-content-container flex flex-col max-w-[1000px] w-full z-10 items-center text-center gap-8"
+        >
+          <div
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-dark border border-border-dark shadow-sm animate-pulse"
+          >
+            <span class="text-lg">🔥</span>
+            <span
+              class="text-primary text-xs md:text-sm font-bold tracking-wide uppercase"
+              >EDITAL 2026 ATUALIZADO</span
+            >
+          </div>
+          <div class="flex flex-col gap-4 max-w-3xl">
+            <h1
+              class="text-5xl md:text-7xl font-black leading-tight tracking-tight text-white"
+            >
+              GABARITA <span class="gold-gradient-text">INSS</span>
+            </h1>
+            <p
+              class="text-text-muted text-lg md:text-2xl font-normal leading-relaxed max-w-2xl mx-auto"
+            >
+              A única plataforma que replica o estilo Cebraspe na perfeição.
+            </p>
+          </div>
+          <div class="w-full flex justify-center pt-4">
+            <button
+              onclick="
+                window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+              "
+              class="group relative flex w-full md:w-auto min-w-[320px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 md:h-16 px-8 bg-primary hover:bg-[#ffe033] text-background-dark text-base md:text-lg font-black tracking-wide shadow-[0_0_40px_-10px_rgba(255,217,0,0.5)] transition-all transform hover:scale-[1.02]"
+            >
+              <span class="truncate uppercase flex items-center gap-2">
+                Quero garantir minha vaga — R$ 47
+                <span
+                  class="material-symbols-outlined group-hover:translate-x-1 transition-transform"
+                  >arrow_forward</span
+                >
+              </span>
+            </button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 w-full mt-12">
+            <div
+              class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm"
+            >
+              <div class="text-primary p-2 bg-primary/10 rounded-lg">
+                <span class="material-symbols-outlined text-[28px]">quiz</span>
+              </div>
+              <div class="flex flex-col gap-1 text-center md:text-left">
+                <h3 class="text-white text-lg font-bold">1.200 Questões C/E</h3>
+                <p class="text-text-muted text-sm">
+                  Questões inéditas no rigoroso estilo Cebraspe.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm"
+            >
+              <div class="text-primary p-2 bg-primary/10 rounded-lg">
+                <span class="material-symbols-outlined text-[28px]"
+                  >laptop_mac</span
+                >
+              </div>
+              <div class="flex flex-col gap-1 text-center md:text-left">
+                <h3 class="text-white text-lg font-bold">Simulador Real</h3>
+                <p class="text-text-muted text-sm">
+                  Ambiente de prova idêntico ao dia do concurso.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm"
+            >
+              <div class="text-primary p-2 bg-primary/10 rounded-lg">
+                <span class="material-symbols-outlined text-[28px]"
+                  >all_inclusive</span
+                >
+              </div>
+              <div class="flex flex-col gap-1 text-center md:text-left">
+                <h3 class="text-white text-lg font-bold">Acesso Vitalício</h3>
+                <p class="text-text-muted text-sm">
+                  Pague uma vez, estude no seu ritmo para sempre.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="w-full flex justify-center px-4 pb-10">
+        <div class="max-w-[1000px] w-full">
+          <div
+            class="relative overflow-hidden rounded-xl border border-primary/30 bg-surface-dark shadow-2xl shadow-black/50 p-6 md:p-8"
+          >
+            <div class="absolute top-0 right-0">
+              <div
+                class="bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-bl-lg"
+              >
+                OFERTA RELÂMPAGO
+              </div>
+            </div>
+            <div
+              class="flex flex-col md:flex-row gap-8 items-center justify-between"
+            >
+              <div
+                class="flex flex-col gap-2 w-full md:w-auto text-center md:text-left"
+              >
+                <h2
+                  class="text-white text-xl md:text-2xl font-bold flex items-center justify-center md:justify-start gap-2"
+                >
+                  <span class="material-symbols-outlined text-primary"
+                    >warning</span
+                  >
+                  LOTE 1: Apenas 47 vagas
+                </h2>
+                <div
+                  class="flex items-baseline justify-center md:justify-start gap-3"
+                >
+                  <span class="text-text-muted text-lg line-through font-medium"
+                    >De R$ 97</span
+                  >
+                  <span class="text-primary text-4xl font-black tracking-tight"
+                    >POR R$ 47</span
+                  >
+                </div>
+                <p class="text-text-muted text-sm">
+                  Menos que uma pizza para mudar seu futuro.
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 w-full md:max-w-[400px]">
+                <div
+                  class="flex justify-between items-end text-sm text-white font-medium"
+                >
+                  <span>Vagas preenchidas</span>
+                  <span class="text-primary">23%</span>
+                </div>
+                <div
+                  class="w-full h-4 bg-background-dark rounded-full overflow-hidden border border-border-dark relative"
+                >
+                  <div
+                    class="h-full bg-gradient-to-r from-yellow-600 via-primary to-yellow-200 rounded-full w-[23%] relative progress-bar-stripe animate-[pulse_2s_infinite]"
+                  >
+                    <div class="absolute inset-0 bg-white/20"></div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-xs text-text-muted">
+                  <span class="material-symbols-outlined text-green-500 text-sm"
+                    >check_circle</span
+                  >
+                  <span>Garantia de 7 dias ou seu dinheiro de volta</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 md:hidden w-full">
+              <button
+                onclick="
+                  window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+                "
+                class="w-full h-12 bg-white/10 hover:bg-white/20 text-white font-bold rounded-lg border border-white/20 transition-colors"
+              >
+                GARANTIR DESCONTO AGORA
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- == SCREEN 2: PROBLEM & SOLUTION == -->
+      <section
+        class="relative flex w-full flex-col py-16 md:py-24 bg-[#181710]"
+      >
+        <div
+          class="layout-container flex flex-col items-center justify-center px-4 md:px-10 lg:px-20 w-full"
+        >
+          <div
+            class="flex flex-col items-center text-center max-w-4xl mx-auto mb-16"
+          >
+            <span
+              class="text-primary text-sm font-bold leading-normal tracking-wider uppercase mb-4"
+            >
+              O que está te impedindo de passar
+            </span>
+            <h2
+              class="text-white text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6"
+            >
+              Por que você estuda tanto e sente que não sai do lugar?
+            </h2>
+            <p
+              class="text-text-gold text-lg font-normal leading-relaxed max-w-2xl"
+            >
+              Identifique os 3 vilões que estão sabotando silenciosamente a sua
+              aprovação no INSS 2026.
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-6xl mx-auto"
+          >
+            <div
+              class="flex flex-col gap-4 rounded-xl border border-[#3a3628] bg-card-dark p-8 hover:border-accent-red/50 transition-colors duration-300 group"
+            >
+              <div
+                class="w-12 h-12 flex items-center justify-center rounded-lg bg-accent-red/10 text-accent-red group-hover:bg-accent-red group-hover:text-white transition-colors duration-300"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >menu_book</span
+                >
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-white text-xl font-bold leading-tight">
+                  Volume sem Resultado
+                </h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  Você lê centenas de páginas de PDFs e assiste a horas de
+                  vídeo-aulas, mas na hora da prova sofre um "branco" e erra o
+                  básico.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-4 rounded-xl border border-[#3a3628] bg-card-dark p-8 hover:border-accent-red/50 transition-colors duration-300 group"
+            >
+              <div
+                class="w-12 h-12 flex items-center justify-center rounded-lg bg-accent-red/10 text-accent-red group-hover:bg-accent-red group-hover:text-white transition-colors duration-300"
+              >
+                <span class="material-symbols-outlined text-3xl">schedule</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-white text-xl font-bold leading-tight">
+                  Tempo Limitado
+                </h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  Conciliar trabalho, família e estudo é exaustivo. Sem um
+                  método direto ao ponto, você desperdiça suas poucas horas
+                  livres.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex flex-col gap-4 rounded-xl border border-[#3a3628] bg-card-dark p-8 hover:border-accent-red/50 transition-colors duration-300 group"
+            >
+              <div
+                class="w-12 h-12 flex items-center justify-center rounded-lg bg-accent-red/10 text-accent-red group-hover:bg-accent-red group-hover:text-white transition-colors duration-300"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >ads_click</span
+                >
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-white text-xl font-bold leading-tight">
+                  Medo do Cebraspe
+                </h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  O método 'uma errada anula uma certa' te paralisa. Você
+                  precisa treinar especificamente para perder o medo de deixar
+                  em branco.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="relative flex w-full flex-col py-20 bg-[#141414]">
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px] pointer-events-none"
+        ></div>
+        <div
+          class="layout-container relative z-10 flex flex-col items-center justify-center px-4 md:px-10 lg:px-20 w-full"
+        >
+          <div
+            class="flex flex-col items-center text-center max-w-4xl mx-auto mb-16"
+          >
+            <span
+              class="text-primary text-sm font-bold leading-normal tracking-wider uppercase mb-4"
+            >
+              Conheça o Gabarita INSS
+            </span>
+            <h2
+              class="text-white text-3xl md:text-4xl lg:text-5xl font-black leading-tight tracking-tight mb-6"
+            >
+              A solução completa para
+              <span class="text-primary">dominar</span> a banca Cebraspe
+            </h2>
+            <p
+              class="text-slate-400 text-lg font-normal leading-relaxed max-w-2xl"
+            >
+              Não é apenas um banco de questões. É um ecossistema focado em
+              aumentar sua nota líquida.
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full max-w-6xl mx-auto"
+          >
+            <div
+              class="relative flex justify-center items-center order-2 lg:order-1"
+            >
+              <div
+                class="relative w-[300px] md:w-[340px] h-[600px] bg-black rounded-[3rem] border-8 border-slate-800 shadow-2xl overflow-hidden"
+              >
+                <div class="w-full h-full bg-[#18181b] flex flex-col p-6">
+                  <div
+                    class="w-full flex justify-between items-center mb-6 text-xs text-white/50"
+                  >
+                    <span>14:30</span>
+                    <div class="flex gap-1">
+                      <span class="material-symbols-outlined text-sm"
+                        >signal_cellular_alt</span
+                      >
+                      <span class="material-symbols-outlined text-sm"
+                        >wifi</span
+                      >
+                      <span class="material-symbols-outlined text-sm"
+                        >battery_full</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex justify-between items-center mb-8">
+                    <span class="material-symbols-outlined text-white"
+                      >arrow_back</span
+                    >
+                    <h4 class="text-white font-semibold">
+                      Direito Previdenciário
+                    </h4>
+                    <span class="material-symbols-outlined text-white"
+                      >more_vert</span
+                    >
+                  </div>
+                  <div class="flex-1 flex flex-col gap-6">
+                    <div
+                      class="bg-[#27272a] p-4 rounded-lg border border-white/5"
+                    >
+                      <span
+                        class="text-primary text-xs font-bold uppercase mb-2 block"
+                        >Questão 42 • Cebraspe</span
+                      >
+                      <p class="text-slate-200 text-sm leading-relaxed">
+                        Acerca da seguridade social no Brasil, julgue o item a
+                        seguir. A saúde é direito de todos e dever do Estado,
+                        garantido mediante políticas sociais e econômicas.
+                      </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-auto mb-8">
+                      <button
+                        class="bg-[#27272a] hover:bg-red-500/20 text-red-400 hover:text-red-300 border border-red-500/30 rounded-lg py-4 font-bold transition-all flex flex-col items-center gap-1 group"
+                      >
+                        <span class="material-symbols-outlined">close</span>
+                        Errado
+                      </button>
+                      <button
+                        class="bg-[#27272a] hover:bg-green-500/20 text-green-400 hover:text-green-300 border border-green-500/30 rounded-lg py-4 font-bold transition-all flex flex-col items-center gap-1 group"
+                      >
+                        <span class="material-symbols-outlined">check</span>
+                        Certo
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="absolute -z-10 top-20 -right-10 w-40 h-40 bg-primary/20 rounded-full blur-2xl"
+              ></div>
+              <div
+                class="absolute -z-10 bottom-20 -left-10 w-40 h-40 bg-accent-green/20 rounded-full blur-2xl"
+              ></div>
+            </div>
+            <div class="flex flex-col gap-8 order-1 lg:order-2">
+              <div class="flex gap-5 items-start">
+                <div
+                  class="flex-shrink-0 w-12 h-12 rounded-lg bg-accent-green/10 flex items-center justify-center text-accent-green border border-accent-green/20"
+                >
+                  <span class="material-symbols-outlined text-2xl"
+                    >verified</span
+                  >
+                </div>
+                <div class="flex flex-col gap-2">
+                  <h3 class="text-white text-xl font-bold">
+                    1.200 Questões Inéditas e Validadas
+                  </h3>
+                  <p class="text-slate-400 text-sm leading-relaxed">
+                    Fuja das questões repetidas de 2016. Nosso time criou
+                    simulados baseados nas tendências mais recentes do Cebraspe
+                    para o INSS.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-5 items-start">
+                <div
+                  class="flex-shrink-0 w-12 h-12 rounded-lg bg-accent-green/10 flex items-center justify-center text-accent-green border border-accent-green/20"
+                >
+                  <span class="material-symbols-outlined text-2xl"
+                    >calculate</span
+                  >
+                </div>
+                <div class="flex flex-col gap-2">
+                  <h3 class="text-white text-xl font-bold">
+                    Simulador de Nota Líquida
+                  </h3>
+                  <p class="text-slate-400 text-sm leading-relaxed">
+                    Pare de contar apenas acertos. Nosso sistema aplica
+                    automaticamente a regra "uma errada anula uma certa" para te
+                    dar a realidade do seu desempenho.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-5 items-start">
+                <div
+                  class="flex-shrink-0 w-12 h-12 rounded-lg bg-accent-green/10 flex items-center justify-center text-accent-green border border-accent-green/20"
+                >
+                  <span class="material-symbols-outlined text-2xl"
+                    >psychology</span
+                  >
+                </div>
+                <div class="flex flex-col gap-2">
+                  <h3 class="text-white text-xl font-bold">
+                    Revisão Inteligente Automática
+                  </h3>
+                  <p class="text-slate-400 text-sm leading-relaxed">
+                    O algoritmo identifica seus pontos fracos e traz de volta as
+                    questões que você errou nos momentos ideais para fixação de
+                    memória de longo prazo.
+                  </p>
+                </div>
+              </div>
+              <div class="pt-6">
+                <button
+                  onclick="
+                    window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+                  "
+                  class="flex w-full md:w-auto cursor-pointer items-center justify-center gap-2 rounded-lg bg-primary hover:bg-yellow-400 text-[#181710] font-bold text-base px-8 py-4 transition-all shadow-[0_0_20px_rgba(255,217,0,0.2)] hover:shadow-[0_0_30px_rgba(255,217,0,0.4)]"
+                >
+                  Quero garantir minha vaga
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- == SCREEN 1: COMPARISON & SOCIAL PROOF == -->
+      <section
+        class="w-full px-4 py-16 md:py-24 bg-background-light dark:bg-background-dark"
+      >
+        <div class="max-w-6xl mx-auto w-full text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">
+            Por que o Gabarita INSS é diferente?
+          </h2>
+          <p class="text-text-muted max-w-2xl mx-auto">
+            Pare de perder tempo com materiais genéricos. Focamos exclusivamente
+            no que cai na sua prova.
+          </p>
+        </div>
+        <div
+          class="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center"
+        >
+          <div
+            class="flex flex-col h-full rounded-2xl border border-white/10 bg-surface-dark p-8 relative overflow-hidden group hover:border-white/20 transition-all duration-300"
+          >
+            <div class="absolute top-0 left-0 w-full h-1 bg-red-500/50"></div>
+            <div class="flex flex-col gap-2 mb-6">
+              <h3 class="text-xl font-bold text-white">Outras Plataformas</h3>
+              <div class="flex flex-col">
+                <span
+                  class="text-3xl font-black text-text-muted/50 line-through decoration-red-500/50"
+                  >Confuso</span
+                >
+                <span
+                  class="text-sm font-medium text-text-muted uppercase tracking-wider"
+                  >sem foco</span
+                >
+              </div>
+            </div>
+            <div
+              class="inline-flex w-fit items-center justify-center rounded-full bg-red-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-red-400 mb-8 border border-red-500/20"
+            >
+              Não recomendado
+            </div>
+            <ul class="flex flex-col gap-4 mt-auto">
+              <li class="flex items-start gap-3 text-text-muted">
+                <span class="material-symbols-outlined text-red-500 shrink-0"
+                  >close</span
+                >
+                <span>Bancas misturadas (FCC, Vunesp, etc.)</span>
+              </li>
+              <li class="flex items-start gap-3 text-text-muted">
+                <span class="material-symbols-outlined text-red-500 shrink-0"
+                  >close</span
+                >
+                <span>20.000 questões genéricas</span>
+              </li>
+              <li class="flex items-start gap-3 text-text-muted">
+                <span class="material-symbols-outlined text-red-500 shrink-0"
+                  >close</span
+                >
+                <span>Sem simulador de nota líquida</span>
+              </li>
+              <li class="flex items-start gap-3 text-text-muted">
+                <span class="material-symbols-outlined text-red-500 shrink-0"
+                  >close</span
+                >
+                <span>Comentários desatualizados</span>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-col h-full rounded-2xl border-2 border-primary bg-surface-dark p-8 relative overflow-hidden shadow-[0_0_40px_-10px_rgba(255,217,0,0.15)] transform md:-translate-y-4 transition-transform hover:scale-[1.02] duration-300"
+          >
+            <div
+              class="absolute top-0 right-0 p-4 opacity-10 pointer-events-none"
+            >
+              <span class="material-symbols-outlined text-9xl text-primary"
+                >verified</span
+              >
+            </div>
+            <div class="flex flex-col gap-2 mb-6 relative z-10">
+              <div class="flex justify-between items-start">
+                <h3 class="text-xl font-bold text-white">Gabarita INSS</h3>
+                <span
+                  class="bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+                  >Recomendado</span
+                >
+              </div>
+              <div class="flex flex-col">
+                <span class="text-4xl font-black text-primary">Focado</span>
+                <span
+                  class="text-sm font-medium text-white uppercase tracking-wider"
+                  >100% Cebraspe</span
+                >
+              </div>
+            </div>
+            <button
+              onclick="
+                window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+              "
+              class="w-full py-3 rounded-lg bg-primary text-background-dark font-bold text-sm uppercase tracking-wide hover:bg-yellow-400 transition-colors mb-8 shadow-lg shadow-primary/20"
+            >
+              Quero Gabaritar o INSS
+            </button>
+            <ul class="flex flex-col gap-4 mt-auto relative z-10">
+              <li class="flex items-start gap-3 text-white font-medium">
+                <div
+                  class="rounded-full bg-green-500/20 p-1 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-green-400 text-lg"
+                    >check</span
+                  >
+                </div>
+                <span>100% focado na banca Cebraspe (Certo/Errado)</span>
+              </li>
+              <li class="flex items-start gap-3 text-white font-medium">
+                <div
+                  class="rounded-full bg-green-500/20 p-1 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-green-400 text-lg"
+                    >check</span
+                  >
+                </div>
+                <span>1.200 questões selecionadas a dedo</span>
+              </li>
+              <li class="flex items-start gap-3 text-white font-medium">
+                <div
+                  class="rounded-full bg-green-500/20 p-1 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-green-400 text-lg"
+                    >check</span
+                  >
+                </div>
+                <span>Simulador de nota real (uma errada anula uma certa)</span>
+              </li>
+              <li class="flex items-start gap-3 text-white font-medium">
+                <div
+                  class="rounded-full bg-green-500/20 p-1 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-green-400 text-lg"
+                    >check</span
+                  >
+                </div>
+                <span>Atualização constante pós-edital</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="w-full bg-surface-dark border-y border-white/5 relative overflow-hidden"
+      >
+        <div
+          class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20 pointer-events-none"
+        >
+          <div
+            class="absolute -top-24 -left-24 w-96 h-96 bg-primary/20 rounded-full blur-[100px]"
+          ></div>
+          <div
+            class="absolute top-1/2 right-0 w-64 h-64 bg-primary/10 rounded-full blur-[80px]"
+          ></div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 py-20 relative z-10 w-full">
+          <div class="flex flex-col lg:flex-row gap-12 lg:gap-20 items-center">
+            <div
+              class="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left"
+            >
+              <div class="relative mb-8">
+                <div
+                  class="w-40 h-40 rounded-full border-4 border-primary p-1 shadow-[0_0_30px_-5px_rgba(255,217,0,0.3)]"
+                >
+                  <div
+                    class="w-full h-full rounded-full bg-cover bg-center overflow-hidden bg-gray-700"
+                    style="background-image: url('img/claraMendes.jpeg');"
+                  ></div>
+                </div>
+                <div
+                  class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-primary text-background-dark px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider whitespace-nowrap shadow-lg"
+                >
+                  Especialista INSS
+                </div>
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold text-white mb-2">
+                Conheça a Criadora
+              </h2>
+              <p class="text-primary font-medium text-lg mb-6">Clara Mendes</p>
+              <div class="prose prose-invert text-text-muted mb-8 max-w-lg">
+                <p>
+                  "Olá, futuro servidor! Criei o Gabarita INSS porque estava
+                  cansada de ver alunos estudando errado. Passei os últimos 2
+                  anos analisando mais de
+                  <span class="text-white font-semibold">15.000 questões</span>
+                  da banca Cebraspe para decodificar o padrão da banca."
+                </p>
+                <p>
+                  "Desenvolvi o método definitivo para sua aprovação no concurso
+                  de 2026, eliminando tudo o que é inútil e focando apenas no
+                  que garante pontos."
+                </p>
+              </div>
+              <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                <div
+                  class="flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10"
+                >
+                  <span class="material-symbols-outlined text-primary"
+                    >verified_user</span
+                  >
+                  <span class="text-sm font-medium text-white"
+                    >Criadora Verificada</span
+                  >
+                </div>
+                <div
+                  class="flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10"
+                >
+                  <span class="material-symbols-outlined text-primary"
+                    >school</span
+                  >
+                  <span class="text-sm font-medium text-white"
+                    >Servidora Pública</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="flex-1 w-full max-w-md lg:max-w-none">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div
+                  class="bg-background-dark/50 backdrop-blur border border-white/10 rounded-xl p-6 flex flex-col items-center text-center hover:border-primary/50 transition-colors duration-300"
+                >
+                  <div class="bg-primary/10 p-3 rounded-full mb-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl"
+                      >groups</span
+                    >
+                  </div>
+                  <span class="text-3xl font-bold text-white mb-1">127+</span>
+                  <span class="text-sm text-text-muted"
+                    >Alunos Aprovados na metodologia</span
+                  >
+                </div>
+                <div
+                  class="bg-background-dark/50 backdrop-blur border border-white/10 rounded-xl p-6 flex flex-col items-center text-center hover:border-primary/50 transition-colors duration-300"
+                >
+                  <div class="bg-primary/10 p-3 rounded-full mb-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl">star</span>
+                  </div>
+                  <span class="text-3xl font-bold text-white mb-1">4.9/5</span>
+                  <span class="text-sm text-text-muted"
+                    >Avaliação média dos estudantes</span
+                  >
+                </div>
+                <div
+                  class="bg-background-dark/50 backdrop-blur border border-white/10 rounded-xl p-6 flex flex-col items-center text-center hover:border-primary/50 transition-colors duration-300 sm:col-span-2"
+                >
+                  <div class="bg-primary/10 p-3 rounded-full mb-3 text-primary">
+                    <span class="material-symbols-outlined text-3xl"
+                      >workspace_premium</span
+                    >
+                  </div>
+                  <span class="text-3xl font-bold text-white mb-1">7 Dias</span>
+                  <span class="text-sm text-text-muted"
+                    >Garantia incondicional. Risco zero para testar.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- == NEW SECTION: TESTIMONIALS == -->
+      <section class="w-full py-20 px-4 bg-background-light dark:bg-[#121210]">
+        <div class="max-w-6xl mx-auto w-full flex flex-col items-center">
+          <div class="text-center mb-12">
+            <span
+              class="text-primary text-sm font-bold tracking-wider uppercase mb-2 block"
+            >
+              Resultados Reais
+            </span>
+            <h2 class="text-3xl md:text-5xl font-black text-white mb-4">
+              O que dizem nossos alunos
+            </h2>
+            <p class="text-text-muted max-w-2xl mx-auto text-lg">
+              Veja as mensagens que recebemos todos os dias de alunos que
+              destravaram seus estudos com o Gabarita INSS.
+            </p>
+          </div>
+
+          <!-- Testimonials Grid/Carousel -->
+          <div
+            class="w-full flex overflow-x-auto pb-8 snap-x snap-mandatory hide-scrollbar md:grid md:grid-cols-3 gap-6 md:gap-8 justify-start md:justify-center md:overflow-visible"
+          >
+            <!-- Depoimento 1 -->
+            <div
+              class="shrink-0 w-[85vw] sm:w-[320px] md:w-full snap-center rounded-2xl overflow-hidden shadow-2xl border border-white/5 bg-surface-dark group hover:border-primary/30 transition-colors"
+            >
+              <img
+                src="img/testimonials/depoimento_1.png"
+                alt="Depoimento de Aluno 1"
+                class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+
+            <!-- Depoimento 2 -->
+            <div
+              class="shrink-0 w-[85vw] sm:w-[320px] md:w-full snap-center rounded-2xl overflow-hidden shadow-2xl border border-white/5 bg-surface-dark group hover:border-primary/30 transition-colors"
+            >
+              <img
+                src="img/testimonials/depoimento_2.png"
+                alt="Depoimento de Aluno 2"
+                class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+
+            <!-- Depoimento 3 -->
+            <div
+              class="shrink-0 w-[85vw] sm:w-[320px] md:w-full snap-center rounded-2xl overflow-hidden shadow-2xl border border-white/5 bg-surface-dark group hover:border-primary/30 transition-colors"
+            >
+              <img
+                src="img/testimonials/depoimento_3.png"
+                alt="Depoimento de Aluno 3"
+                class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+        <style>
+          .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+          }
+          .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+          }
+        </style>
+      </section>
+
+      <!-- == SCREEN 4: MAIN OFFER & GUARANTEE == -->
+      <section
+        class="w-full py-16 px-4 md:py-24 bg-gradient-to-b from-background-dark to-surface-dark/50 border-t border-border-dark"
+      >
+        <div class="max-w-4xl mx-auto flex flex-col items-center w-full">
+          <div class="mb-10 text-center">
+            <span
+              class="inline-block px-4 py-1.5 mb-4 text-xs font-bold tracking-wider text-primary uppercase bg-primary/10 rounded-full border border-primary/20"
+            >
+              Oportunidade Única
+            </span>
+            <h2
+              class="text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight"
+            >
+              TUDO ISSO HOJE:
+            </h2>
+          </div>
+          <div class="w-full relative group">
+            <div
+              class="absolute -inset-1 bg-gradient-to-r from-primary/30 to-yellow-600/30 rounded-2xl blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"
+            ></div>
+            <div
+              class="relative w-full rounded-2xl border-2 border-primary bg-surface-dark p-6 md:p-10 shadow-2xl"
+            >
+              <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-surface-border pb-6 mb-6 gap-4"
+              >
+                <div>
+                  <h3 class="text-2xl font-bold text-white mb-2">
+                    Pacote Gabarita INSS 2026
+                  </h3>
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-green-500 text-sm"
+                      >verified</span
+                    >
+                    <span class="text-slate-400 text-sm"
+                      >Acesso Imediato &amp; Vitalício</span
+                    >
+                  </div>
+                </div>
+                <div class="flex flex-col items-end self-start md:self-center">
+                  <span
+                    class="bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-full mb-2 animate-pulse"
+                    >OFERTA LOTE 1</span
+                  >
+                  <div class="flex items-baseline gap-1">
+                    <span
+                      class="text-slate-500 text-lg line-through font-medium"
+                      >R$ 197</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                <div class="space-y-6">
+                  <div>
+                    <h4
+                      class="text-primary font-bold text-sm uppercase tracking-wide mb-4"
+                    >
+                      O que você recebe:
+                    </h4>
+                    <ul class="space-y-3">
+                      <li
+                        class="flex items-start gap-3 text-slate-200 text-sm md:text-base"
+                      >
+                        <span
+                          class="material-symbols-outlined text-primary shrink-0"
+                          >check_circle</span
+                        >
+                        <span
+                          ><strong>1.200 Questões Comentadas</strong> (Foco
+                          Cebraspe)</span
+                        >
+                      </li>
+                      <li
+                        class="flex items-start gap-3 text-slate-200 text-sm md:text-base"
+                      >
+                        <span
+                          class="material-symbols-outlined text-primary shrink-0"
+                          >check_circle</span
+                        >
+                        <span
+                          ><strong>Simulador de Prova Real</strong> com
+                          ranking</span
+                        >
+                      </li>
+                      <li
+                        class="flex items-start gap-3 text-slate-200 text-sm md:text-base"
+                      >
+                        <span
+                          class="material-symbols-outlined text-primary shrink-0"
+                          >check_circle</span
+                        >
+                        <span
+                          ><strong>Plataforma de Revisão</strong>
+                          Inteligente</span
+                        >
+                      </li>
+                      <li
+                        class="flex items-start gap-3 text-slate-200 text-sm md:text-base"
+                      >
+                        <span
+                          class="material-symbols-outlined text-primary shrink-0"
+                          >check_circle</span
+                        >
+                        <span
+                          ><strong>Acesso Vitalício</strong> ao material</span
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="pt-4 border-t border-dashed border-surface-border"
+                  >
+                    <h4
+                      class="text-green-400 font-bold text-sm uppercase tracking-wide mb-4 flex items-center gap-2"
+                    >
+                      <span class="material-symbols-outlined text-base"
+                        >card_giftcard</span
+                      >
+                      Bônus Exclusivos Lote 1:
+                    </h4>
+                    <ul class="space-y-3">
+                      <li
+                        class="flex items-start gap-3 text-slate-300 text-sm md:text-base"
+                      >
+                        <span
+                          class="material-symbols-outlined text-green-400 shrink-0"
+                          >add_task</span
+                        >
+                        <span>Atualizações Garantidas para 2026</span>
+                      </li>
+                      <li
+                        class="flex flex-col gap-1 text-slate-300 text-sm md:text-base"
+                      >
+                        <div class="flex items-center gap-3">
+                          <span class="material-symbols-outlined text-green-400 shrink-0">picture_as_pdf</span>
+                          <span><strong>O Guia Sniper:</strong> Dominando o Cebraspe (INSS)</span>
+                        </div>
+                        <p class="text-xs text-slate-400 ml-9 leading-relaxed">Técnicas essenciais de resolução de prova: aprenda a evitar pegadinhas, chutar com segurança e utilizar a estratégia de não responder (deixar em branco) para proteger seus pontos e aumentar sua nota final.</p>
+                      </li>
+                      <li
+                        class="flex flex-col gap-1 text-slate-300 text-sm md:text-base"
+                      >
+                        <div class="flex items-center gap-3">
+                          <span class="material-symbols-outlined text-green-400 shrink-0">picture_as_pdf</span>
+                          <span><strong>GUIA DEFINITIVO:</strong> Edital Verticalizado</span>
+                        </div>
+                        <p class="text-xs text-slate-400 ml-9 leading-relaxed">Mapa de estudos prático focado na banca Cebraspe. Descubra exatamente o que estudar e como aplicar o Ciclo de Domínio (Teoria, Questões e Revisão) para organizar seus estudos com eficiência.</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col justify-center items-center bg-background-dark/50 rounded-xl p-6 border border-surface-border"
+                >
+                  <p class="text-slate-400 text-sm font-medium mb-2">
+                    Pagamento único de
+                  </p>
+                  <div class="flex items-start gap-1 mb-1">
+                    <span class="text-2xl text-primary font-bold mt-2">R$</span>
+                    <span
+                      class="text-7xl font-black text-primary tracking-tighter"
+                      >47</span
+                    >
+                    <span class="text-2xl text-primary font-bold mt-2"
+                      >,00</span
+                    >
+                  </div>
+                  <p class="text-slate-400 text-xs mb-8">
+                    ou em até 12 x de R$ 5,32
+                  </p>
+                  <button
+                    onclick="
+                      window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+                    "
+                    class="w-full bg-primary hover:bg-yellow-400 text-background-dark font-black text-lg py-4 px-6 rounded-lg shadow-lg shadow-yellow-500/20 transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group/btn"
+                  >
+                    GARANTIR MINHA VAGA AGORA
+                    <span
+                      class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform"
+                      >arrow_forward</span
+                    >
+                  </button>
+                  <div
+                    class="flex items-center gap-4 mt-6 grayscale opacity-60"
+                  >
+                    <span class="material-symbols-outlined text-3xl"
+                      >credit_card</span
+                    >
+                    <svg class="h-6 w-6 self-center" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5.283 18.36a3.505 3.505 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.504 3.504 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.505 3.505 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.505 3.505 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.483 2.483 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.482 2.482 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.482 2.482 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.483 2.483 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8 pt-6 border-t border-surface-border text-center">
+                <p
+                  class="inline-flex items-center gap-2 text-red-400 font-semibold bg-red-400/10 px-4 py-2 rounded-lg border border-red-400/20"
+                >
+                  <span class="material-symbols-outlined filled text-lg"
+                    >warning</span
+                  >
+                  ATENÇÃO: Quando acabar o Lote 1, o preço subirá para R$ 97.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="w-full py-20 px-4 bg-background-dark border-t border-surface-border"
+      >
+        <div class="max-w-3xl mx-auto w-full">
+          <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <div class="shrink-0 relative">
+              <div
+                class="absolute inset-0 bg-green-500/20 blur-2xl rounded-full"
+              ></div>
+              <div
+                class="relative size-32 md:size-40 flex items-center justify-center"
+              >
+                <span
+                  class="material-symbols-outlined text-[120px] md:text-[140px] text-green-500"
+                  >verified_user</span
+                >
+              </div>
+            </div>
+            <div class="flex flex-col text-center md:text-left">
+              <h2
+                class="text-3xl md:text-4xl font-black text-white mb-4 leading-tight"
+              >
+                Garantia Blindada de <span class="text-green-500">7 Dias</span>
+              </h2>
+              <p class="text-slate-300 text-lg leading-relaxed mb-6">
+                Você tem risco zero. Entre, baixe os materiais, use o simulador
+                e teste tudo. Se você não gostar do material por
+                <strong class="text-white">qualquer motivo</strong>, devolvemos
+                100% do seu investimento.
+              </p>
+              <div class="flex flex-col md:flex-row items-center gap-4">
+                <p class="text-slate-400 text-sm">
+                  Sem perguntas. Sem burocracia.
+                </p>
+                <div
+                  class="hidden md:block h-1 w-1 bg-slate-600 rounded-full"
+                ></div>
+                <p class="text-slate-400 text-sm">O risco é todo nosso.</p>
+              </div>
+              <div
+                class="mt-8 flex flex-wrap justify-center md:justify-start gap-3"
+              >
+                <div
+                  class="flex items-center gap-2 bg-surface-dark border border-surface-border px-3 py-1.5 rounded text-xs text-slate-400"
+                >
+                  <span class="material-symbols-outlined text-base">lock</span>
+                  Compra Segura
+                </div>
+                <div
+                  class="flex items-center gap-2 bg-surface-dark border border-surface-border px-3 py-1.5 rounded text-xs text-slate-400"
+                >
+                  <span class="material-symbols-outlined text-base"
+                    >verified</span
+                  >
+                  Satisfação Garantida
+                </div>
+                <div
+                  class="flex items-center gap-2 bg-surface-dark border border-surface-border px-3 py-1.5 rounded text-xs text-slate-400"
+                >
+                  <span class="material-symbols-outlined text-base"
+                    >privacy_tip</span
+                  >
+                  Privacidade Protegida
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- == SCREEN 5: FAQ & FINAL CONVERSION == -->
+      <section class="w-full bg-[#0A0A0A] py-20 px-4">
+        <div class="max-w-[800px] mx-auto flex flex-col gap-10 w-full">
+          <div class="text-center space-y-4">
+            <span
+              class="inline-block py-1 px-3 rounded-full bg-surface-dark border border-border-dark text-primary text-xs font-bold uppercase tracking-wider"
+              >Tire suas dúvidas</span
+            >
+            <h2
+              class="text-3xl md:text-4xl font-black tracking-tight text-white"
+            >
+              Perguntas Frequentes
+            </h2>
+            <p class="text-text-secondary max-w-lg mx-auto">
+              Confira as principais dúvidas dos nossos alunos sobre a plataforma
+              e a metodologia de ensino.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4">
+            <details
+              class="group rounded-xl border border-border-dark bg-surface-dark open:bg-surface-dark/50 transition-all duration-300"
+            >
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-4 p-6"
+              >
+                <span class="text-base font-semibold text-white"
+                  >Como acesso a plataforma após a compra?</span
+                >
+                <span
+                  class="material-symbols-outlined text-text-secondary transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 pt-0 text-text-secondary">
+                <p class="leading-relaxed">
+                  Assim que o pagamento for confirmado, você receberá um e-mail
+                  da Wiapy com seus dados de acesso (login e senha). O acesso
+                  é imediato para pagamentos via cartão de crédito ou PIX.
+                </p>
+              </div>
+            </details>
+            <details
+              class="group rounded-xl border border-border-dark bg-surface-dark open:bg-surface-dark/50 transition-all duration-300"
+              open=""
+            >
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-4 p-6"
+              >
+                <span class="text-base font-semibold text-white"
+                  >O sistema funciona bem no celular?</span
+                >
+                <span
+                  class="material-symbols-outlined text-text-secondary transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 pt-0 text-text-secondary">
+                <p class="leading-relaxed">
+                  Sim! A plataforma é totalmente responsiva e otimizada para
+                  funcionar perfeitamente em smartphones, tablets e
+                  computadores. Você pode estudar onde e quando quiser.
+                </p>
+              </div>
+            </details>
+            <details
+              class="group rounded-xl border border-border-dark bg-surface-dark open:bg-surface-dark/50 transition-all duration-300"
+            >
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-4 p-6"
+              >
+                <span class="text-base font-semibold text-white"
+                  >O conteúdo está atualizado para o edital de 2026?</span
+                >
+                <span
+                  class="material-symbols-outlined text-text-secondary transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 pt-0 text-text-secondary">
+                <p class="leading-relaxed">
+                  Com certeza. Nossa equipe pedagógica monitora constantemente
+                  as atualizações legislativas e o perfil da banca Cebraspe para
+                  garantir que você estude apenas o que realmente cai na prova.
+                </p>
+              </div>
+            </details>
+            <details
+              class="group rounded-xl border border-border-dark bg-surface-dark open:bg-surface-dark/50 transition-all duration-300"
+            >
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-4 p-6"
+              >
+                <span class="text-base font-semibold text-white"
+                  >O pagamento pela Wiapy é seguro?</span
+                >
+                <span
+                  class="material-symbols-outlined text-text-secondary transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 pt-0 text-text-secondary">
+                <p class="leading-relaxed">
+                  Sim, a Wiapy é uma das plataformas mais seguras de produtos digitais da
+                  América Latina e utiliza criptografia de ponta para garantir a
+                  segurança total dos seus dados financeiros durante a
+                  transação.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="w-full bg-background-dark py-24 px-4 relative overflow-hidden"
+      >
+        <div
+          class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-4xl opacity-10 pointer-events-none"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-primary via-transparent to-transparent rounded-full blur-[100px]"
+          ></div>
+        </div>
+        <div
+          class="relative z-10 max-w-[800px] mx-auto text-center flex flex-col items-center gap-8 w-full"
+        >
+          <div class="space-y-4">
+            <h2
+              class="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight"
+            >
+              Última chance do <span class="text-primary">Lote 1</span>
+            </h2>
+            <p
+              class="text-lg md:text-xl text-text-secondary max-w-2xl mx-auto font-light"
+            >
+              O preço vai subir em breve. Não deixe para depois. Garanta sua
+              vaga agora mesmo e comece a treinar como se estivesse no dia da
+              prova.
+            </p>
+          </div>
+          <div
+            class="w-full max-w-md bg-surface-dark/50 border border-border-dark p-6 rounded-2xl backdrop-blur-sm shadow-2xl"
+          >
+            <div class="flex flex-col gap-6">
+              <div class="flex items-baseline justify-center gap-2 text-white">
+                <span class="text-base text-red-500 line-through font-bold"
+                  >De R$ 97,00</span
+                >
+                <span class="text-3xl font-bold">Por apenas</span>
+              </div>
+              <button
+                onclick="
+                  window.location.href = 'https://pay.wiapy.com/7jZ9qrHZvo'
+                "
+                class="w-full group relative flex items-center justify-center gap-3 overflow-hidden rounded-xl bg-primary py-4 px-6 text-background-dark shadow-[0_0_40px_-10px_rgba(255,217,0,0.5)] transition-all hover:scale-[1.02] hover:shadow-[0_0_60px_-15px_rgba(255,217,0,0.7)]"
+              >
+                <div
+                  class="absolute inset-0 bg-white/20 group-hover:bg-white/30 transition-colors"
+                ></div>
+                <span
+                  class="relative z-10 text-lg md:text-xl font-black tracking-wide uppercase"
+                  >R$ 47</span
+                >
+                <span class="material-symbols-outlined relative z-10 font-bold"
+                  >arrow_forward</span
+                >
+              </button>
+              <div
+                class="flex items-center justify-center gap-2 text-xs text-text-secondary"
+              >
+                <span class="material-symbols-outlined text-green-500 text-sm"
+                  >lock</span
+                >
+                Pagamento 100% Seguro via Wiapy
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="w-full bg-[#0f0e0a] border-t border-border-dark">
+      <div
+        class="container mx-auto max-w-[960px] px-6 py-12 flex flex-col gap-8"
+      >
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-6"
+        >
+          <div class="flex-1 flex justify-center md:justify-start items-center gap-2 text-white">
+            <span class="material-symbols-outlined text-primary text-xl"
+              >school</span
+            >
+            <span class="font-bold tracking-tight">Gabarita INSS</span>
+          </div>
+        </div>
+        <div class="h-px w-full bg-border-dark"></div>
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left"
+        >
+          <p class="text-xs text-text-secondary">
+            Copyright © 2026 Gabarita INSS. Todos os direitos reservados.
+          </p>
+          <p class="text-xs text-text-secondary opacity-60">
+            Feito com foco na sua aprovação.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
