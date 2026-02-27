@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gabarita INSS - Hero &amp; Urgency Counter</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffd900",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#181710", /* Matched to the provided component base */
+                        "surface-dark": "#28261b",
+                        "border-dark": "#3a3727",
+                        "text-muted": "#bcb79a"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom utilities for gradients if needed beyond Tailwind */
+        .gold-gradient-text {
+            background: linear-gradient(to right, #ffd900, #fff7ad, #ffd900);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .progress-bar-stripe {
+            background-image: linear-gradient(45deg,rgba(255,255,255,.15) 25%,transparent 25%,transparent 50%,rgba(255,255,255,.15) 50%,rgba(255,255,255,.15) 75%,transparent 75%,transparent);
+            background-size: 1rem 1rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display min-h-screen flex flex-col overflow-x-hidden">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-dark/90 border-b border-border-dark px-6 py-4 flex justify-center">
+<div class="flex items-center justify-between w-full max-w-[1200px]">
+<div class="flex items-center gap-3 text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-3xl">school</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight">Gabarita INSS</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-8">
+<a class="text-white/80 hover:text-primary transition-colors text-sm font-medium" href="#">Sobre</a>
+<a class="text-white/80 hover:text-primary transition-colors text-sm font-medium" href="#">Depoimentos</a>
+<a class="text-white/80 hover:text-primary transition-colors text-sm font-medium" href="#">Planos</a>
+</div>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-primary hover:bg-yellow-400 text-background-dark text-sm font-bold transition-all shadow-lg shadow-primary/20">
+<span>Entrar</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col">
+<!-- Hero Section -->
+<section class="relative flex flex-col items-center justify-center pt-16 pb-12 px-4 md:px-10">
+<!-- Background Elements -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-primary/10 blur-[120px] rounded-full"></div>
+</div>
+<div class="layout-content-container flex flex-col max-w-[1000px] w-full z-10 items-center text-center gap-8">
+<!-- Badge -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-dark border border-border-dark shadow-sm animate-pulse">
+<span class="text-lg">🔥</span>
+<span class="text-primary text-xs md:text-sm font-bold tracking-wide uppercase">EDITAL 2026 ATUALIZADO</span>
+</div>
+<!-- Headlines -->
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight text-white">
+                                GABARITA <span class="gold-gradient-text">INSS</span>
+</h1>
+<p class="text-text-muted text-lg md:text-2xl font-normal leading-relaxed max-w-2xl mx-auto">
+                                A única plataforma que replica o estilo Cebraspe na perfeição.
+                            </p>
+</div>
+<!-- CTA Button -->
+<div class="w-full flex justify-center pt-4">
+<button class="group relative flex w-full md:w-auto min-w-[320px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 md:h-16 px-8 bg-primary hover:bg-[#ffe033] text-background-dark text-base md:text-lg font-black tracking-wide shadow-[0_0_40px_-10px_rgba(255,217,0,0.5)] transition-all transform hover:scale-[1.02]">
+<span class="truncate uppercase flex items-center gap-2">
+                                    Quero garantir minha vaga — R$ 47
+                                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</button>
+</div>
+<!-- Value Props Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 w-full mt-12">
+<!-- Prop 1 -->
+<div class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm">
+<div class="text-primary p-2 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-[28px]">quiz</span>
+</div>
+<div class="flex flex-col gap-1 text-center md:text-left">
+<h3 class="text-white text-lg font-bold">1.200 Questões C/E</h3>
+<p class="text-text-muted text-sm">Questões inéditas no rigoroso estilo Cebraspe.</p>
+</div>
+</div>
+<!-- Prop 2 -->
+<div class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm">
+<div class="text-primary p-2 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-[28px]">laptop_mac</span>
+</div>
+<div class="flex flex-col gap-1 text-center md:text-left">
+<h3 class="text-white text-lg font-bold">Simulador Real</h3>
+<p class="text-text-muted text-sm">Ambiente de prova idêntico ao dia do concurso.</p>
+</div>
+</div>
+<!-- Prop 3 -->
+<div class="flex flex-col items-center md:items-start gap-3 rounded-xl border border-border-dark bg-surface-dark/50 hover:bg-surface-dark/80 transition-colors p-6 backdrop-blur-sm">
+<div class="text-primary p-2 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-[28px]">all_inclusive</span>
+</div>
+<div class="flex flex-col gap-1 text-center md:text-left">
+<h3 class="text-white text-lg font-bold">Acesso Vitalício</h3>
+<p class="text-text-muted text-sm">Pague uma vez, estude no seu ritmo para sempre.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Urgency Bar Section -->
+<section class="w-full flex justify-center px-4 pb-10">
+<div class="max-w-[1000px] w-full">
+<div class="relative overflow-hidden rounded-xl border border-primary/30 bg-surface-dark shadow-2xl shadow-black/50 p-6 md:p-8">
+<!-- Urgent Tag -->
+<div class="absolute top-0 right-0">
+<div class="bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-bl-lg">
+                                    OFERTA RELÂMPAGO
+                                </div>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center justify-between">
+<!-- Left: Offer Info -->
+<div class="flex flex-col gap-2 w-full md:w-auto text-center md:text-left">
+<h2 class="text-white text-xl md:text-2xl font-bold flex items-center justify-center md:justify-start gap-2">
+<span class="material-symbols-outlined text-primary">warning</span>
+                                        LOTE 1: Apenas 47 vagas
+                                    </h2>
+<div class="flex items-baseline justify-center md:justify-start gap-3">
+<span class="text-text-muted text-lg line-through font-medium">De R$ 97</span>
+<span class="text-primary text-4xl font-black tracking-tight">POR R$ 47</span>
+</div>
+<p class="text-text-muted text-sm">Menos que uma pizza para mudar seu futuro.</p>
+</div>
+<!-- Right: Progress Bar -->
+<div class="flex flex-col gap-3 w-full md:max-w-[400px]">
+<div class="flex justify-between items-end text-sm text-white font-medium">
+<span>Vagas preenchidas</span>
+<span class="text-primary">23%</span>
+</div>
+<div class="w-full h-4 bg-background-dark rounded-full overflow-hidden border border-border-dark relative">
+<div class="h-full bg-gradient-to-r from-yellow-600 via-primary to-yellow-200 rounded-full w-[23%] relative progress-bar-stripe animate-[pulse_2s_infinite]">
+<div class="absolute inset-0 bg-white/20"></div>
+</div>
+</div>
+<div class="flex items-center gap-2 text-xs text-text-muted">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span>Garantia de 7 dias ou seu dinheiro de volta</span>
+</div>
+</div>
+</div>
+<!-- Mobile sticky button only visible on scroll usually, but here inline for layout -->
+<div class="mt-6 md:hidden w-full">
+<button class="w-full h-12 bg-white/10 hover:bg-white/20 text-white font-bold rounded-lg border border-white/20 transition-colors">
+                                    GARANTIR DESCONTO AGORA
+                                </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof / Footer quick glance -->
+<section class="border-t border-border-dark bg-[#12110c] py-8 px-4">
+<div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<!-- Logos representing news/institutions (abstract) -->
+<div class="h-8 w-24 bg-white/20 rounded md:w-32" data-alt="Logotipo de parceiro institucional 1"></div>
+<div class="h-8 w-24 bg-white/20 rounded md:w-32" data-alt="Logotipo de parceiro institucional 2"></div>
+<div class="h-8 w-24 bg-white/20 rounded md:w-32" data-alt="Logotipo de parceiro institucional 3"></div>
+<div class="h-8 w-24 bg-white/20 rounded md:w-32" data-alt="Logotipo de parceiro institucional 4"></div>
+</div>
+<p class="text-center text-text-muted text-xs mt-8">© 2024 Gabarita INSS. Todos os direitos reservados.</p>
+</section>
+</main>
+</div>
+</div>
+</body></html>
